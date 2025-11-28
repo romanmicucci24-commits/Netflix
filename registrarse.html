@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registrarse Netflix</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<style>
+  
+    body {
+      background-image: url('https://cloudfront-us-east-1.images.arcpublishing.com/infobae/4DPM42K2SNBQJIFZE7AKFJNOC4.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    
+      position: relative;
+      z-index: 1;
+    }
+    </style>
+
+
+<body class="bg-black text-white flex items-center justify-center h-screen">
+  <div class="bg-gray-900 p-8 rounded-lg shadow-md w-full max-w-md">
+    <h1 class="text-2xl font-bold mb-6 text-center text-red-600">Crear cuenta</h1>
+    <form>
+      <div class="mb-4">
+        <label for="nombre" class="block text-sm font-medium text-gray-300 mb-1">Nombre completo</label>
+        <input type="text" id="nombre" class="w-full px-4 py-2 rounded bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-red-600" required>
+      </div>
+      <div class="mb-4">
+        <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Correo electrónico</label>
+        <input type="email" id="email" class="w-full px-4 py-2 rounded bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-red-600" required>
+      </div>
+      <div class="mb-6">
+        <label for="password" class="block text-sm font-medium text-gray-300 mb-1">Contraseña</label>
+        <input type="password" id="password" class="w-full px-4 py-2 rounded bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-red-600" required>
+      </div>
+      <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded transition">Registrarse</button>
+   
+    </form>
+    <p class="text-gray-400 mt-4 text-sm text-center">
+    </p>
+  </div>
+
+    <form onsubmit="event.preventDefault(); window.location.href='pago.html';"></form>
+</body>
+</html>

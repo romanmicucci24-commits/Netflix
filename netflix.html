@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Netflix</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+  
+    body {
+      background-image: url('https://cloudfront-us-east-1.images.arcpublishing.com/infobae/4DPM42K2SNBQJIFZE7AKFJNOC4.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    
+      position: relative;
+      z-index: 1;
+    }
+
+  
+    .bg-black {
+      background-color: transparent; 
+    }
+    .bg-black.bg-opacity-90 {
+      background-color: rgba(0, 0, 0, 0.5); 
+    }
+
+    
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none; 
+      scrollbar-width: none; 
+    }
+    
+    .preview-video {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      object-fit: cover;
+      border-radius: 0.5rem;
+      display: none;
+      z-index: 10;
+    }
+    .card:hover .preview-video {
+      display: block;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans select-none">
+
+  <nav class="fixed top-0 left-0 right-0 bg-black bg-opacity-90 backdrop-blur-md z-50 flex items-center justify-between px-6 py-4">
+  <div class="text-3xl font-extrabold text-red-600 cursor-pointer select-text">NETFLIX</div>
+  <div class="hidden md:flex space-x-6 text-sm font-semibold">
+    <a href="buscar.html" class="hover:underline">Buscar</a>
+    <a href="series.html" class="hover:underline">Series</a>
+    <a href="peliculas.html" class="hover:underline">Películas</a>
+    <a href="juegos.html" class="hover:underline">Juegos</a>
+    <a href="minet.html" class="hover:underline">Mi Netflix</a>
+
+
+  </div>
+</nav>
+
+  <section class="pt-24 pb-12 px-6 md:px-12 max-w-7xl mx-auto">
+    <h1 class="text-5xl md:text-6xl font-extrabold mb-4 max-w-3xl leading-tight">Encuentra algo que valga la pena mirar hoy.</h1>
+    <p class="text-gray-400 text-lg max-w-xl mb-8">Recomendaciones personalizadas en tiempo real con previews instantáneos y etiquetas destacadas.</p>
+<a href="login.html" class="bg-red-600 hover:bg-red-700 px-8 py-3 rounded font-semibold text-lg transition inline-block">Comenzar a mirar</a>
+  </section>
+
+  <section class="mb-16 px-6 md:px-12 max-w-7xl mx-auto">
+    <h2 class="text-2xl font-semibold mb-6">Recomendados para ti</h2>
+    <div class="flex overflow-x-auto space-x-4 no-scrollbar pb-2">
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://images.ctfassets.net/4cd45et68cgf/2V17juFkL39sPcn7XlbIBG/bf7e98c1a4ed6930d4856d7303d942a2/ES-LA_Carter_Teaser_Cross_Vertical_RGB_PRE.jpeg?w=1200" alt="Título 1" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        <video class="preview-video" src="https://youtu.be/sglK9_mI33M?si=xRM9CWuVm_U1vS3Q" muted loop></video>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">#1 en TV Shows</span>
+          <h3 class="font-semibold mt-1">Carter</h3>
+          <p class="text-gray-300 mt-1 text-xs">Un hombre sin recuerdo tiene una única misión.</p>
+        </div>
+      </div>
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://indicepolitico.com/wp-content/uploads/2017/11/Bright_LAS-691x1024.jpg" alt="Título 2" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">Emmy Award Winner</span>
+          <h3 class="font-semibold mt-1">Bright</h3>
+          <p class="text-gray-300 mt-1 text-xs">Humanos, orcos, elfos... todo el mundo solo intenta vivir en armonía.</p>
+        </div>
+      </div>
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://hips.hearstapps.com/hmg-prod/images/hogar-cartel-1583396855.jpg" alt="Título 3" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">#3 en Películas</span>
+          <h3 class="font-semibold mt-1">HOGAR</h3>
+          <p class="text-gray-300 mt-1 text-xs">Hogar, dulce hogar. ¿O no? Javier Gutiérrez (Campeones), Mario Casas (Palmeras en la nieve).</p>
+        </div>
+      </div>
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://m.media-amazon.com/images/I/91jkF8kLQqL._UF894,1000_QL80_.jpg" alt="Título 4" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">#5 en TV Shows</span>
+          <h3 class="font-semibold mt-1">Narcos</h3>
+          <p class="text-gray-300 mt-1 text-xs">Serie que narra los esfuerzos de Estados Unidos, a través principalmente de la DEA y las autoridades y policía de Colombia.</p>
+        </div>
+      </div>
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://www.digitaltrends.com/wp-content/uploads/2024/08/mrdRhs7ZEF8Xw9nBsrQCa0NCvTq.jpg?p=1" alt="Título 5" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">#7 en Películas</span>
+          <h3 class="font-semibold mt-1">The Union</h3>
+          <p class="text-gray-300 mt-1 text-xs">Acción y mucho romance (No apto para niños).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-16 px-6 md:px-12 max-w-7xl mx-auto">
+    <h2 class="text-2xl font-semibold mb-6">Top 10 en tu país</h2>
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://www.nochedecine.com/wp-content/uploads/2019/04/nt_19_La-perfeccion-interior.jpg" alt="Top 1" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">1</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">La Perfección</h3>
+          <p class="text-gray-300 text-xs">Drama, Suspenso, 2025</p>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://hips.hearstapps.com/hmg-prod/images/pedro-paramo-netflix-66df164ebf4c7.jpg?crop=1xw:1xh;center,top" alt="Top 2" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">2</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Pedro Páramo</h3>
+          <p class="text-gray-300 text-xs">Acción, Aventura, 2025</p>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://hips.hearstapps.com/hmg-prod/images/kmiat03nz58gmc0pqzkfucqmcf1-6687db307f6b2.jpg?resize=980:*" alt="Top 3" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">3</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Superdetective en hollywood</h3>
+          <p class="text-gray-300 text-xs">Acción, 2025</p>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://www.ecartelera.com/images/noticias/fotos/33400/33455/1.jpg" alt="Top 4" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">4</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Narcos</h3>
+          <p class="text-gray-300 text-xs">Suspenso, 2025</p>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://hips.hearstapps.com/hmg-prod/images/wsnbsv7ohgm1kzmim8iqithltmj-668534d67a7fa.jpg?crop=1xw:1xh;center,top" alt="Top 5" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">5</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Atlas</h3>
+          <p class="text-gray-300 text-xs">Acciión, 2025</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black text-gray-400 py-10 text-center text-xs">
+    <p>© 2025 Netflix, Inc.</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.card').forEach(card => {
+      const video = card.querySelector('video.preview-video');
+      card.addEventListener('mouseenter', () => {
+        if(video) {
+          video.style.display = 'block';
+          video.play();
+        }
+      });
+      card.addEventListener('mouseleave', () => {
+        if(video) {
+          video.pause();
+          video.style.display = 'none';
+          video.currentTime = 0;
+        }
+      });
+    });
+  </script>
+</body>
+</html>

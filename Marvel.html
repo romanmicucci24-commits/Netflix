@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Netflix Clone 2025 - Completo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Scrollbar oculto para carruseles */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none; /* IE y Edge */
+      scrollbar-width: none; /* Firefox */
+    }
+    /* Video preview efecto */
+    .preview-video {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      object-fit: cover;
+      border-radius: 0.5rem;
+      display: none;
+      z-index: 10;
+    }
+    .card:hover .preview-video {
+      display: block;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans select-none">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 right-0 bg-black bg-opacity-90 backdrop-blur-md z-50 flex items-center justify-between px-6 py-4">
+    <div class="text-3xl font-extrabold text-red-600 cursor-pointer select-text">NETFLIX</div>
+    <div class="hidden md:flex space-x-6 text-sm font-semibold">
+      <a href="#" class="hover:underline">Buscar</a>
+      <a href="#" class="hover:underline">Series</a>
+      <a href="#" class="hover:underline">Películas</a>
+      <a href="#" class="hover:underline">Juegos</a>
+      <a href="#" class="hover:underline">Mi Netflix</a>
+    </div>
+    <div class="md:hidden text-gray-400 cursor-pointer">
+      &#9776; <!-- icono hamburguesa simple -->
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="pt-24 pb-12 px-6 md:px-12 max-w-7xl mx-auto">
+    <h1 class="text-5xl md:text-6xl font-extrabold mb-4 max-w-3xl leading-tight">Encuentra algo que valga la pena mirar hoy.</h1>
+    <p class="text-gray-400 text-lg max-w-xl mb-8">Recomendaciones personalizadas en tiempo real con previews instantáneos y etiquetas destacadas.</p>
+    <button class="bg-red-600 hover:bg-red-700 px-8 py-3 rounded font-semibold text-lg transition">Comenzar a mirar</button>
+  </section>
+
+  <!-- Carrusel de Recomendados -->
+  <section class="mb-16 px-6 md:px-12 max-w-7xl mx-auto">
+    <h2 class="text-2xl font-semibold mb-6">Recomendados para ti</h2>
+    <div class="flex overflow-x-auto space-x-4 no-scrollbar pb-2">
+      <!-- Tarjeta -->
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://picsum.photos/id/1011/400/225" alt="Título 1" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        <video class="preview-video" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" muted loop></video>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">#1 en TV Shows</span>
+          <h3 class="font-semibold mt-1">La Casa de Papel</h3>
+          <p class="text-gray-300 mt-1 text-xs">Un grupo de ladrones ejecuta el mayor atraco.</p>
+        </div>
+      </div>
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://picsum.photos/id/1012/400/225" alt="Título 2" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        <video class="preview-video" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" muted loop></video>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">Emmy Award Winner</span>
+          <h3 class="font-semibold mt-1">Stranger Things</h3>
+          <p class="text-gray-300 mt-1 text-xs">Misterios sobrenaturales en un pueblo pequeño.</p>
+        </div>
+      </div>
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://picsum.photos/id/1013/400/225" alt="Título 3" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        <video class="preview-video" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" muted loop></video>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">#3 en Películas</span>
+          <h3 class="font-semibold mt-1">El Irlandés</h3>
+          <p class="text-gray-300 mt-1 text-xs">Una saga criminal basada en hechos reales.</p>
+        </div>
+      </div>
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://picsum.photos/id/1014/400/225" alt="Título 4" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        <video class="preview-video" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" muted loop></video>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">#5 en TV Shows</span>
+          <h3 class="font-semibold mt-1">Bridgerton</h3>
+          <p class="text-gray-300 mt-1 text-xs">Drama de época con mucho romance.</p>
+        </div>
+      </div>
+      <div class="relative w-56 card cursor-pointer rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://picsum.photos/id/1015/400/225" alt="Título 5" class="w-full rounded-lg object-cover h-36 md:h-48" />
+        <video class="preview-video" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" muted loop></video>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent px-3 py-2 text-sm opacity-0 group-hover:opacity-100 transition">
+          <span class="bg-red-600 px-1 rounded text-xs font-bold">#7 en Películas</span>
+          <h3 class="font-semibold mt-1">Roma</h3>
+          <p class="text-gray-300 mt-1 text-xs">Historia personal y conmovedora.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Top 10 -->
+  <section class="mb-16 px-6 md:px-12 max-w-7xl mx-auto">
+    <h2 class="text-2xl font-semibold mb-6">Top 10 en tu país</h2>
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+      <!-- Item Top 10 -->
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://picsum.photos/id/1021/400/225" alt="Top 1" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">1</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Serie Popular</h3>
+          <p class="text-gray-300 text-xs">Drama, Suspenso, 2024</p>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://picsum.photos/id/1022/400/225" alt="Top 2" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">2</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Película Épica</h3>
+          <p class="text-gray-300 text-xs">Acción, Aventura, 2023</p>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://picsum.photos/id/1023/400/225" alt="Top 3" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">3</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Documental Impactante</h3>
+          <p class="text-gray-300 text-xs">Realidad, 2022</p>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://picsum.photos/id/1024/400/225" alt="Top 4" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">4</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Comedia Favorita</h3>
+          <p class="text-gray-300 text-xs">Comedia, 2023</p>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg cursor-pointer group">
+        <img src="https://picsum.photos/id/1025/400/225" alt="Top 5" class="w-full h-auto object-cover" />
+        <div class="absolute top-0 left-0 bg-red-600 text-white px-2 py-1 font-bold text-xl select-text">5</div>
+        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition">
+          <h3 class="font-semibold text-lg">Thriller Psicológico</h3>
+          <p class="text-gray-300 text-xs">Suspenso, 2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-400 py-10 text-center text-xs">
+    <p>© 2025 Netflix, Inc.</p>
+  </footer>
+
+  <script>
+    // Reproducir video al hacer hover y pausar al salir
+    document.querySelectorAll('.card').forEach(card => {
+      const video = card.querySelector('video.preview-video');
+      card.addEventListener('mouseenter', () => {
+        if(video) {
+          video.style.display = 'block';
+          video.play();
+        }
+      });
+      card.addEventListener('mouseleave', () => {
+        if(video) {
+          video.pause();
+          video.style.display = 'none';
+          video.currentTime = 0;
+        }
+      });
+    });
+  
+  </script>
+</body>
+</html>
